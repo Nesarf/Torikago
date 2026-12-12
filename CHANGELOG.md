@@ -8,6 +8,29 @@ The files are gone, so this is the only copy of each version's account in the re
 reason it is written out rather than pointed at: a note opened once and never again is 43 files in the
 root for the sake of a reader who is already here.
 
+## v1.21.1 — 2026-11-27
+
+### Security
+
+- **A destination reached through a link is refused, not only one whose written name is refused.**
+  Checking the path a caller typed answered a narrower question than the one that matters: the same
+  directory can be reached by a second name, and only the resolved one says where a write would land.
+
+### Added
+
+- **`FORMAT_MATRIX.md`, with a test that keeps the document honest.** What each format layer can and
+  cannot tell this tool apart was spread across commit messages and a TODO; it is a table now, and the
+  test fails when the table and the code disagree in either direction.
+
+### Changed
+
+- **The per-release notes are gone.** 43 `RELEASE_NOTES_<version>.md` files in the root became this
+  file, which is also where the release workflow now takes the body of each GitHub release from.
+- **`--purge` is documented in the README**, next to the staging it ends.
+- **Python 3.9 is gone from the ubuntu matrix cell**, which the runner no longer offers.
+- **The security direction is paused where a reader meets the rules first**, with the direction it
+  points at recorded rather than left as an abandoned thread.
+
 ## v1.21.0 — 2026-11-01
 
 The fifth beat, on the copy and never on the original.
